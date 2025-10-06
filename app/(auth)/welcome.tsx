@@ -10,7 +10,7 @@ import Animated, { FadeIn } from "react-native-reanimated";
 const Welcome = () => {
   const router = useRouter();
   return (
-    <ScreenWrapper showPattern={true}>
+    <ScreenWrapper showPattern={true} bgOpacity={0.5}>
       <View style={styles.container}>
         <View style={{ alignItems: "center" }}>
           <Typo color={colors.white} size={43} fontWeight={"900"}>
@@ -57,7 +57,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "space-around",
     paddingHorizontal: spacingX._20,
-    marginVertical: spacingY._10,
+    marginVertical: spacingY._30,
   },
   background: {
     flex: 1,
